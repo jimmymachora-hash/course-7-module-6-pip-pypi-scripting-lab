@@ -1,6 +1,11 @@
 
 from datetime import datetime
 import os
+import sys
+
+# Make the lib directory available for imports
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 
 def generate_log(data):
     # STEP 1: Validate input
